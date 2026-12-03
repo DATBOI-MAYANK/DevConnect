@@ -1,6 +1,6 @@
-import { Events } from "../models/events.model";
-import { ApiError } from "../utils/ApiError";
-import parseDate from "../utils/dataHelper";
+import { Events } from "../models/events.model.js";
+import { ApiError } from "../utils/ApiError.js";
+import parseDate from "../utils/dataHelper.js";
 
 
 async function syncEvents() {

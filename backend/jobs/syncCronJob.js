@@ -1,6 +1,6 @@
 import cron from "node-cron";
-import { ApiError } from "../utils/ApiError";
-import syncEvents from "../service/eventSyncService";
+import { ApiError } from "../utils/ApiError.js";
+import syncEvents from "../service/eventSyncService.js";
 
 
 function initCronJob() {

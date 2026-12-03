@@ -1,6 +1,7 @@
 import "dotenv/config";
 import ConnectDB from "./Database/database.js";
 import { app } from "./app.js";
+import initCronJob from "./jobs/syncCronJob.js";
 const PORT = process.env.PORT || 8000;
 
 ConnectDB()
@@ -11,6 +12,7 @@ ConnectDB()
     });
     app.listen(PORT, () => {
       console.log(`App is listening to port ${PORT}`);
+      initCronJob();
     });
   })
   .catch((error) => {

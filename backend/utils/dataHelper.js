@@ -1,31 +1,18 @@
 
-const  parseDate = async (rawDate) => {
-  const dateStr = String(rawDate);
-
-    // If the string length indicates two concatenated 13-digit millisecond timestamps
-    if (dateStr.length >= 26) {
-      const startEpoch = Number(dateStr.slice(0, 13));
-      const endEpoch = Number(dateStr.slice(13, 26));
-      return {
-        startDate: new Date(startEpoch),
-        endDate: new Date(endEpoch)
-      };
-    }
-
-    // If it's a single 13-digit epoch timestamp
-    if (dateStr.length >= 13) {
-      const epoch = Number(dateStr.slice(0, 13));
-      return {
-        startDate: new Date(epoch),
-        endDate: null
-      };
-    }
-
+export function parseEventDates(rawDate) {
+  if (Array.isArray(rawDate)) {
+    const startMs = Number(rawDate[0]);
+    const endMs = rawDate[1] !== undefined ? Number(rawDate[1]) : null;
 
     return {
-      startDate: new Date(rawDate),
-      endDate: null
+      startDate: Number.isFinite(startMs) ? new Date(startMs) : null,
+      endDate: Number.isFinite(endMs) ? new Date(endMs) : null,
     };
-}
+  }
 
-export default parseDate;
+  const parsed = new Date(rawDate);
+  return {
+    startDate: Number.isNaN(parsed.getTime()) ? null : parsed,
+    endDate: null,
+  };
+}

@@ -5,7 +5,7 @@ import { DB_NAME } from "../constants/constants.js";
 const ConnectDB = async () => {
   try {
     const ConnectionInstance = await mongoose.connect(
-      `${process.env.MONGODB_URL}/${DB_NAME}`
+      `${process.env.MONGODB_URL}${DB_NAME}`
     );
     console.log(
       `\n MongoDB Host connected !! DB Host : ${ConnectionInstance.connection.host}`

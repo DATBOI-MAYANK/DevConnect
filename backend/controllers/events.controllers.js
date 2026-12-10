@@ -41,11 +41,11 @@ const getEvents = asyncHandler(async (req, res) => {
 
 
         const [events, total] = await Promise.all([
-            Event.find(filter).sort({ startDate: 1 }).skip(skip).limit(limitNum).lean(),
-            Event.countDocuments(filter),
+            Events.find(filter).sort({ startDate: 1 }).skip(skip).limit(limitNum).lean(),
+            Events.countDocuments(filter),
         ]);
 
-        return res.status(200).json(ApiResponse(200, {
+        return res.status(200).json( new ApiResponse(200, {
             events,
             pagination: {
                 total,
@@ -56,6 +56,7 @@ const getEvents = asyncHandler(async (req, res) => {
         }));
 
     } catch (err) {
+        console.error("getEvents error:", err);
         throw new ApiError(500, "Could not load events.")
     }
 })

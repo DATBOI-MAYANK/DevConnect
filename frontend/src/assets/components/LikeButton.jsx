@@ -1,6 +1,6 @@
 import { Heart } from "lucide-react";
 import { useDispatch, useSelector } from "react-redux";
-import { Like } from "../../features/PostSlice/postSlice.js";
+import { Like } from "../../slices/PostSlice/postSlice.js";
 
 function LikeButton({ postId, post: postProp, onLiked }) {
   const dispatch = useDispatch();

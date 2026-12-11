@@ -3,7 +3,7 @@ import ClickSpark from "./ClickSpark.jsx";
 import LikeButton from "./LikeButton.jsx";
 import CommentBox from "./CommentBox.jsx";
 import { useDispatch, useSelector } from "react-redux";
-import { fetchPosts } from "../../features/PostSlice/postSlice.js";
+import { fetchPosts } from "../../slices/PostSlice/postSlice.js";
 import CommentList from "./CommentList.jsx";
 import { Copy, X, ChevronLeft, ChevronRight } from "lucide-react";
 import { Link } from "react-router-dom";

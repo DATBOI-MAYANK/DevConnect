@@ -2,7 +2,7 @@ import  { useEffect } from "react";
 import { Outlet } from "react-router-dom";
 import { useDispatch } from "react-redux";
 import axios from "axios";
-import { logout } from "./features/IsLoggedIn/loginSlice";
+import { logout } from "./slices/IsLoggedIn/loginSlice";
 import { useLocation } from "react-router-dom";
 
 function Layout() {

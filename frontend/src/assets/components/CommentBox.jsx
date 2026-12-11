@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useDispatch } from "react-redux";
-import { addComment } from "../../features/PostSlice/postSlice.js";
+import { addComment } from "../../slices/PostSlice/postSlice.js";
 import { MessageCircle } from "lucide-react";
 import Modal from "react-modal";
 import { useSelector } from "react-redux";

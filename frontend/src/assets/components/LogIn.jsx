@@ -5,7 +5,7 @@ import ClickSpark from "./ClickSpark";
 import Modal from "react-modal";
 import { useNavigate } from "react-router-dom";
 import { useDispatch } from "react-redux";
-import { setLogin } from "../../features/IsLoggedIn/loginSlice";
+import { setLogin } from "../../slices/IsLoggedIn/loginSlice";
 import { Mail, Lock, LogIn, Eye, EyeOff, ShieldCheck } from "lucide-react";
 import Logo from "../Logo/Logo-removebg.png";
 

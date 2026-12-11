@@ -4,7 +4,7 @@ import ClickSpark from "./ClickSpark";
 import { useNavigate, Link } from "react-router-dom";
 import Modal from "react-modal";
 import { useDispatch } from "react-redux";
-import { setLogin } from "../../features/IsLoggedIn/loginSlice";
+import { setLogin } from "../../slices/IsLoggedIn/loginSlice";
 import ErrorBoundary from "./ErrorBoundary";
 import {
   User,

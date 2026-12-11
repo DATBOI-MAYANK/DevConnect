@@ -4,7 +4,7 @@ import {
   fetchFollowRecords,
   followUser,
   unfollowUser,
-} from "../../features/FollowSlice/followSlice..js";
+} from "../../slices/FollowSlice/followSlice..js";
 
 function FollowBtn({ userId, currentUserId }) {
   const dispatch = useDispatch();

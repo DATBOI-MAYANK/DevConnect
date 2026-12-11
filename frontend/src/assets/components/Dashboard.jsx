@@ -3,7 +3,7 @@ import { useSelector, useDispatch } from "react-redux";
 import { Link } from "react-router-dom";
 import ClickSpark from "../components/ClickSpark.jsx";
 import LikeButton from "./LikeButton.jsx";
-import { fetchPosts } from "../../features/PostSlice/postSlice";
+import { fetchPosts } from "../../slices/PostSlice/postSlice";
 import axios from "axios";
 import ErrorBoundary from "./ErrorBoundary.jsx";
 import CommentList from "./CommentList.jsx";

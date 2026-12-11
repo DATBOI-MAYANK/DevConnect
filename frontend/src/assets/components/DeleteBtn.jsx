@@ -1,6 +1,6 @@
 import { Trash2 } from "lucide-react";
 import { useDispatch } from "react-redux";
-import { deletePost } from "../../features/PostSlice/postSlice.js";
+import { deletePost } from "../../slices/PostSlice/postSlice.js";
 import { useState } from "react";
 import Modal from "react-modal";
 
